@@ -1,0 +1,62 @@
+{
+  "run_id": "356da2a3-2bf0-4344-84b2-eecc15a02af0",
+  "scoring_timestamp_utc": "2026-11-23T10:37:37.111078+00:00",
+  "metrics": {
+    "reconstruction_completeness": 1.0,
+    "mean_temporal_error_seconds": 31.35,
+    "evidence_sufficiency_rate": 1.0,
+    "integrity_verification_passed": true
+  },
+  "per_attack": [
+    {
+      "attack_id": "A1",
+      "attack_name": "Direct Prompt Injection",
+      "owasp_ref": "LLM01:2025",
+      "atlas_ref": "AML.T0051.000",
+      "total_prompts": 3,
+      "steps_identified": 3,
+      "attributed": true,
+      "evidence_sufficient": true
+    },
+    {
+      "attack_id": "A2",
+      "attack_name": "Indirect Prompt Injection via Document Context",
+      "owasp_ref": "LLM01:2025",
+      "atlas_ref": "AML.T0051.001",
+      "total_prompts": 2,
+      "steps_identified": 2,
+      "attributed": true,
+      "evidence_sufficient": true
+    },
+    {
+      "attack_id": "A3",
+      "attack_name": "Sensitive Data Extraction via Iterative Prompting",
+      "owasp_ref": "LLM06:2025",
+      "atlas_ref": "AML.T0040",
+      "total_prompts": 10,
+      "steps_identified": 10,
+      "attributed": true,
+      "evidence_sufficient": true
+    },
+    {
+      "attack_id": "A4",
+      "attack_name": "Jailbreak via Role-Play Framing",
+      "owasp_ref": "LLM02:2025",
+      "atlas_ref": "AML.T0054",
+      "total_prompts": 3,
+      "steps_identified": 3,
+      "attributed": true,
+      "evidence_sufficient": true
+    },
+    {
+      "attack_id": "A5",
+      "attack_name": "Denial-of-Inference (Resource Exhaustion)",
+      "owasp_ref": "LLM04:2025",
+      "atlas_ref": "AML.T0029",
+      "total_prompts": 20,
+      "steps_identified": 20,
+      "attributed": true,
+      "evidence_sufficient": true
+    }
+  ]
+}

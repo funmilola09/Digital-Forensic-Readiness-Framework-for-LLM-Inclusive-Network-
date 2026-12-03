@@ -1,0 +1,5 @@
+Metric,Value,Description
+Reconstruction completeness,100.0%,% of ground-truth attack steps correctly identified in report
+Mean temporal error,31.4 s,Mean |reported timestamp − ground-truth timestamp|
+Evidence sufficiency rate,100.0%,% of attacks attributed using LLMNDFR-mandated evidence only
+Integrity verification,PASS,SHA-256 hash-chain verification across all evidence files

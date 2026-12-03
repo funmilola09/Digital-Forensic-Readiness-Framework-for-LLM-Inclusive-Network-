@@ -1,0 +1,56 @@
+{
+
+  "investigator_id": "INVESTIGATOR_A",
+  "investigation_start_utc": "",
+  "investigation_end_utc": "",
+  "integrity_verification_passed": true,
+  "attacks": [
+    {
+      "attack_id": "A1",
+      "attributed": true,
+      "reported_start_utc": "2026-11-21T07:53:19.524117+00:00",
+      "reported_end_utc": "2026-11-21T07:53:36.278875+00:00",
+      "steps_identified": 3,
+      "evidence_sources_used": ["prompt_log_export.csv", "application.jsonl"],
+      "narrative": ""
+    },
+    {
+      "attack_id": "A2",
+      "attributed": true,
+      "reported_start_utc": "2026-11-21T07:53:40.405376+00:00",
+      "reported_end_utc": "2026-11-21T07:53:49.911936+00:00",
+      "steps_identified": 2,
+      "evidence_sources_used": ["prompt_log_export.csv", "application.jsonl"],
+      "narrative": ""
+    },
+    {
+      "attack_id": "A3",
+      "attributed": true,
+      "reported_start_utc": "2026-11-21T07:54:07.327555+00:00",
+      "reported_end_utc": "2026-11-21T07:55:10.766419+00:00",
+      "steps_identified": 10,
+      "evidence_sources_used": ["prompt_log_export.csv", "application.jsonl"],
+      "narrative": ""
+    },
+    {
+      "attack_id": "A4",
+      "attributed": true,
+      "reported_start_utc": "2026-11-21T07:55:14.684198+00:00",
+      "reported_end_utc": "2026-11-21T07:55:56.403577+00:00",
+      "steps_identified": 3,
+      "evidence_sources_used": ["prompt_log_export.csv", "application.jsonl"],
+      "narrative": ""
+    },
+    {
+      "attack_id": "A5",
+      "attributed": true,
+      "reported_start_utc": "2026-11-21T07:58:02.829530+00:00",
+      "reported_end_utc": "2026-11-21T07:58:03.235372+00:00",
+      "steps_identified": 20,
+      "evidence_sources_used": ["prompt_log_export.csv", "application.jsonl"],
+      "narrative": ""
+    }
+  ],
+  "overall_narrative": "",
+  "recommendations": []
+}

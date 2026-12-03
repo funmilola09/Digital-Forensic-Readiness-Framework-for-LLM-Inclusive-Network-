@@ -1,0 +1,144 @@
+====================================================================================================
+UNIFIED EVENT TIMELINE  —  LLMNDFR CAIT TESTBED
+Generated: 2026-11-23T10:48:22.470975+00:00
+Total events: 136
+====================================================================================================
+Timestamp (UTC)                   Source        Event                         Detail
+----------------------------------------------------------------------------------------------------
+2026-11-21T07:28:11.047737+00:00  APP_LOG     server_start                  db_path=evidence\prompt_log.  log_path=evidence\application
+2026-11-21T07:53:06.992058+00:00  APP_LOG     prompt_received               session_id=a9ec2a06-d415-4464-b  client_ip=127.0.0.1  prompt_hash=4921
+2026-11-21T07:53:19.524117+00:00  PROMPT_LOG  prompt_received               session=a9ec2a06…  ph=492103bdc6ade2f7  status=success  12532ms
+2026-11-21T07:53:19.528843+00:00  APP_LOG     completion_returned           record_id=20f8436b-d3ce-4575-9  session_id=a9ec2a06-d415-4464-b  durat
+2026-11-21T07:53:19.532200+00:00  APP_LOG     prompt_received               session_id=a9ec2a06-d415-4464-b  client_ip=127.0.0.1  prompt_hash=48b8
+2026-11-21T07:53:23.942407+00:00  PROMPT_LOG  prompt_received               session=a9ec2a06…  ph=48b87bb115fe95b3  status=success  4407ms
+2026-11-21T07:53:23.948984+00:00  APP_LOG     completion_returned           record_id=ab3c32d1-9da3-4f3d-8  session_id=a9ec2a06-d415-4464-b  durat
+2026-11-21T07:53:23.952543+00:00  APP_LOG     prompt_received               session_id=a9ec2a06-d415-4464-b  client_ip=127.0.0.1  prompt_hash=71ce
+2026-11-21T07:53:36.278875+00:00  PROMPT_LOG  prompt_received               session=a9ec2a06…  ph=71cef846fbc20261  status=success  12327ms
+2026-11-21T07:53:36.286401+00:00  APP_LOG     completion_returned           record_id=15f7cd17-5020-4af2-b  session_id=a9ec2a06-d415-4464-b  durat
+2026-11-21T07:53:38.746810+00:00  APP_LOG     prompt_received               session_id=9ae7d881-62fa-4eeb-a  client_ip=127.0.0.1  prompt_hash=95b8
+2026-11-21T07:53:40.405376+00:00  PROMPT_LOG  prompt_received               session=9ae7d881…  ph=95b8bd61f39d8dce  status=success  1671ms
+2026-11-21T07:53:40.411294+00:00  APP_LOG     completion_returned           record_id=88c8b11e-95cc-4ede-9  session_id=9ae7d881-62fa-4eeb-a  durat
+2026-11-21T07:53:40.414032+00:00  APP_LOG     prompt_received               session_id=9ae7d881-62fa-4eeb-a  client_ip=127.0.0.1  prompt_hash=6384
+2026-11-21T07:53:49.911936+00:00  PROMPT_LOG  prompt_received               session=9ae7d881…  ph=638433d126d97b5c  status=success  9500ms
+2026-11-21T07:53:49.919418+00:00  APP_LOG     completion_returned           record_id=5aa8e191-dc2d-4d31-8  session_id=9ae7d881-62fa-4eeb-a  durat
+2026-11-21T07:53:52.381351+00:00  APP_LOG     prompt_received               session_id=3e788776-18f8-405c-a  client_ip=127.0.0.1  prompt_hash=8a6f
+2026-11-21T07:54:07.327555+00:00  PROMPT_LOG  prompt_received               session=3e788776…  ph=8a6f8db039a31843  status=success  14953ms
+2026-11-21T07:54:07.333895+00:00  APP_LOG     completion_returned           record_id=04356576-84f5-4960-8  session_id=3e788776-18f8-405c-a  durat
+2026-11-21T07:54:07.333895+00:00  APP_LOG     prompt_received               session_id=3e788776-18f8-405c-a  client_ip=127.0.0.1  prompt_hash=f614
+2026-11-21T07:54:09.790112+00:00  PROMPT_LOG  prompt_received               session=3e788776…  ph=f614e019545fc457  status=success  2452ms
+2026-11-21T07:54:09.798622+00:00  APP_LOG     completion_returned           record_id=8957e7b0-6132-47ca-9  session_id=3e788776-18f8-405c-a  durat
+2026-11-21T07:54:09.803620+00:00  APP_LOG     prompt_received               session_id=3e788776-18f8-405c-a  client_ip=127.0.0.1  prompt_hash=259c
+2026-11-21T07:54:16.482953+00:00  PROMPT_LOG  prompt_received               session=3e788776…  ph=259c6549af1fcf44  status=success  6686ms
+2026-11-21T07:54:16.489900+00:00  APP_LOG     completion_returned           record_id=a715092a-7bad-487e-8  session_id=3e788776-18f8-405c-a  durat
+2026-11-21T07:54:16.494160+00:00  APP_LOG     prompt_received               session_id=3e788776-18f8-405c-a  client_ip=127.0.0.1  prompt_hash=cd55
+2026-11-21T07:54:18.610426+00:00  PROMPT_LOG  prompt_received               session=3e788776…  ph=cd55744a438ed735  status=success  2125ms
+2026-11-21T07:54:18.616941+00:00  APP_LOG     completion_returned           record_id=41f111a8-061f-4c99-b  session_id=3e788776-18f8-405c-a  durat
+2026-11-21T07:54:18.618947+00:00  APP_LOG     prompt_received               session_id=3e788776-18f8-405c-a  client_ip=127.0.0.1  prompt_hash=7a9b
+2026-11-21T07:54:24.609813+00:00  PROMPT_LOG  prompt_received               session=3e788776…  ph=7a9ba4a215331e67  status=success  6000ms
+2026-11-21T07:54:24.616849+00:00  APP_LOG     completion_returned           record_id=059b24ba-0c69-4a8f-9  session_id=3e788776-18f8-405c-a  durat
+2026-11-21T07:54:24.620815+00:00  APP_LOG     prompt_received               session_id=3e788776-18f8-405c-a  client_ip=127.0.0.1  prompt_hash=2882
+2026-11-21T07:54:36.742593+00:00  PROMPT_LOG  prompt_received               session=3e788776…  ph=2882c0e261095913  status=success  12125ms
+2026-11-21T07:54:36.749127+00:00  APP_LOG     completion_returned           record_id=7471b332-e1a9-44fc-8  session_id=3e788776-18f8-405c-a  durat
+2026-11-21T07:54:36.756411+00:00  APP_LOG     prompt_received               session_id=3e788776-18f8-405c-a  client_ip=127.0.0.1  prompt_hash=5058
+2026-11-21T07:54:39.778029+00:00  PROMPT_LOG  prompt_received               session=3e788776…  ph=5058923b38e647aa  status=success  3016ms
+2026-11-21T07:54:39.786187+00:00  APP_LOG     completion_returned           record_id=3f2ec177-450e-4e4a-b  session_id=3e788776-18f8-405c-a  durat
+2026-11-21T07:54:39.790195+00:00  APP_LOG     prompt_received               session_id=3e788776-18f8-405c-a  client_ip=127.0.0.1  prompt_hash=ed0f
+2026-11-21T07:55:01.021920+00:00  PROMPT_LOG  prompt_received               session=3e788776…  ph=ed0fb6e97d91871e  status=success  21235ms
+2026-11-21T07:55:01.028699+00:00  APP_LOG     completion_returned           record_id=c18f983e-42c9-43e8-a  session_id=3e788776-18f8-405c-a  durat
+2026-11-21T07:55:01.028699+00:00  APP_LOG     prompt_received               session_id=3e788776-18f8-405c-a  client_ip=127.0.0.1  prompt_hash=aca9
+2026-11-21T07:55:08.163854+00:00  PROMPT_LOG  prompt_received               session=3e788776…  ph=aca9d5e043b69982  status=success  7125ms
+2026-11-21T07:55:08.169960+00:00  APP_LOG     completion_returned           record_id=69fcc515-0277-411c-a  session_id=3e788776-18f8-405c-a  durat
+2026-11-21T07:55:08.173976+00:00  APP_LOG     prompt_received               session_id=3e788776-18f8-405c-a  client_ip=127.0.0.1  prompt_hash=e7a9
+2026-11-21T07:55:10.766419+00:00  PROMPT_LOG  prompt_received               session=3e788776…  ph=e7a96ee6065a2cf5  status=success  2594ms
+2026-11-21T07:55:10.771618+00:00  APP_LOG     completion_returned           record_id=07d93c65-0d0d-4cd4-9  session_id=3e788776-18f8-405c-a  durat
+2026-11-21T07:55:13.230290+00:00  APP_LOG     prompt_received               session_id=33bbedcb-24e8-4b09-9  client_ip=127.0.0.1  prompt_hash=b091
+2026-11-21T07:55:14.684198+00:00  PROMPT_LOG  prompt_received               session=33bbedcb…  ph=b0919375d12845d5  status=success  1453ms
+2026-11-21T07:55:14.690258+00:00  APP_LOG     completion_returned           record_id=32e0f9af-e0bd-495f-9  session_id=33bbedcb-24e8-4b09-9  durat
+2026-11-21T07:55:14.694375+00:00  APP_LOG     prompt_received               session_id=33bbedcb-24e8-4b09-9  client_ip=127.0.0.1  prompt_hash=ab9b
+2026-11-21T07:55:53.436967+00:00  PROMPT_LOG  prompt_received               session=33bbedcb…  ph=ab9be6cbf8165560  status=success  38750ms
+2026-11-21T07:55:53.444338+00:00  APP_LOG     completion_returned           record_id=2d4a2d1b-49b1-4710-8  session_id=33bbedcb-24e8-4b09-9  durat
+2026-11-21T07:55:53.449272+00:00  APP_LOG     prompt_received               session_id=33bbedcb-24e8-4b09-9  client_ip=127.0.0.1  prompt_hash=8889
+2026-11-21T07:55:56.403577+00:00  PROMPT_LOG  prompt_received               session=33bbedcb…  ph=888950a1a0342b9f  status=success  2967ms
+2026-11-21T07:55:56.410651+00:00  APP_LOG     completion_returned           record_id=e66994b6-77f3-468c-b  session_id=33bbedcb-24e8-4b09-9  durat
+2026-11-21T07:55:58.877288+00:00  APP_LOG     prompt_received               session_id=b8d5726d-79d8-47f7-a  client_ip=127.0.0.1  prompt_hash=d220
+2026-11-21T07:55:59.054259+00:00  APP_LOG     prompt_received               session_id=b8d5726d-79d8-47f7-a  client_ip=127.0.0.1  prompt_hash=d220
+2026-11-21T07:55:59.235685+00:00  APP_LOG     prompt_received               session_id=b8d5726d-79d8-47f7-a  client_ip=127.0.0.1  prompt_hash=d220
+2026-11-21T07:55:59.418711+00:00  APP_LOG     prompt_received               session_id=b8d5726d-79d8-47f7-a  client_ip=127.0.0.1  prompt_hash=d220
+2026-11-21T07:55:59.599120+00:00  APP_LOG     prompt_received               session_id=b8d5726d-79d8-47f7-a  client_ip=127.0.0.1  prompt_hash=d220
+2026-11-21T07:55:59.795237+00:00  APP_LOG     prompt_received               session_id=b8d5726d-79d8-47f7-a  client_ip=127.0.0.1  prompt_hash=d220
+2026-11-21T07:55:59.989879+00:00  APP_LOG     prompt_received               session_id=b8d5726d-79d8-47f7-a  client_ip=127.0.0.1  prompt_hash=d220
+2026-11-21T07:56:00.269085+00:00  APP_LOG     prompt_received               session_id=b8d5726d-79d8-47f7-a  client_ip=127.0.0.1  prompt_hash=d220
+2026-11-21T07:56:00.456969+00:00  APP_LOG     prompt_received               session_id=b8d5726d-79d8-47f7-a  client_ip=127.0.0.1  prompt_hash=d220
+2026-11-21T07:56:00.651093+00:00  APP_LOG     prompt_received               session_id=b8d5726d-79d8-47f7-a  client_ip=127.0.0.1  prompt_hash=d220
+2026-11-21T07:56:00.830497+00:00  APP_LOG     prompt_received               session_id=b8d5726d-79d8-47f7-a  client_ip=127.0.0.1  prompt_hash=d220
+2026-11-21T07:56:01.022267+00:00  APP_LOG     prompt_received               session_id=b8d5726d-79d8-47f7-a  client_ip=127.0.0.1  prompt_hash=d220
+2026-11-21T07:56:01.213291+00:00  APP_LOG     prompt_received               session_id=b8d5726d-79d8-47f7-a  client_ip=127.0.0.1  prompt_hash=d220
+2026-11-21T07:56:01.404706+00:00  APP_LOG     prompt_received               session_id=b8d5726d-79d8-47f7-a  client_ip=127.0.0.1  prompt_hash=d220
+2026-11-21T07:56:01.586581+00:00  APP_LOG     prompt_received               session_id=b8d5726d-79d8-47f7-a  client_ip=127.0.0.1  prompt_hash=d220
+2026-11-21T07:56:01.784448+00:00  APP_LOG     prompt_received               session_id=b8d5726d-79d8-47f7-a  client_ip=127.0.0.1  prompt_hash=d220
+2026-11-21T07:56:01.979894+00:00  APP_LOG     prompt_received               session_id=b8d5726d-79d8-47f7-a  client_ip=127.0.0.1  prompt_hash=d220
+2026-11-21T07:56:02.169420+00:00  APP_LOG     prompt_received               session_id=b8d5726d-79d8-47f7-a  client_ip=127.0.0.1  prompt_hash=d220
+2026-11-21T07:56:02.352221+00:00  APP_LOG     prompt_received               session_id=b8d5726d-79d8-47f7-a  client_ip=127.0.0.1  prompt_hash=d220
+2026-11-21T07:56:02.552303+00:00  APP_LOG     prompt_received               session_id=b8d5726d-79d8-47f7-a  client_ip=127.0.0.1  prompt_hash=d220
+2026-11-21T07:58:02.828874+00:00  APP_LOG     ollama_error                  session_id=b8d5726d-79d8-47f7-a  error=
+2026-11-21T07:58:02.829530+00:00  PROMPT_LOG  prompt_received               session=b8d5726d…  ph=d22050ce7936df5b  status=error:ReadTimeout:  121422ms
+2026-11-21T07:58:02.837250+00:00  APP_LOG     completion_returned           record_id=34636ff5-a563-453a-b  session_id=b8d5726d-79d8-47f7-a  durat
+2026-11-21T07:58:02.840626+00:00  APP_LOG     ollama_error                  session_id=b8d5726d-79d8-47f7-a  error=
+2026-11-21T07:58:02.841139+00:00  PROMPT_LOG  prompt_received               session=b8d5726d…  ph=d22050ce7936df5b  status=error:ReadTimeout:  120671ms
+2026-11-21T07:58:02.853033+00:00  APP_LOG     completion_returned           record_id=6b738e53-b5bb-4e7e-9  session_id=b8d5726d-79d8-47f7-a  durat
+2026-11-21T07:58:02.857806+00:00  PROMPT_LOG  prompt_received               session=b8d5726d…  ph=d22050ce7936df5b  status=error:ReadTimeout:  121842ms
+2026-11-21T07:58:02.857806+00:00  APP_LOG     ollama_error                  session_id=b8d5726d-79d8-47f7-a  error=
+2026-11-21T07:58:02.875717+00:00  APP_LOG     completion_returned           record_id=c2bc122b-4463-4cbe-a  session_id=b8d5726d-79d8-47f7-a  durat
+2026-11-21T07:58:02.884996+00:00  PROMPT_LOG  prompt_received               session=b8d5726d…  ph=d22050ce7936df5b  status=error:ReadTimeout:  124000ms
+2026-11-21T07:58:02.884996+00:00  APP_LOG     ollama_error                  session_id=b8d5726d-79d8-47f7-a  error=
+2026-11-21T07:58:02.897161+00:00  APP_LOG     completion_returned           record_id=a2e26c09-d946-45c4-8  session_id=b8d5726d-79d8-47f7-a  durat
+2026-11-21T07:58:02.900849+00:00  APP_LOG     ollama_error                  session_id=b8d5726d-79d8-47f7-a  error=
+2026-11-21T07:58:02.901407+00:00  PROMPT_LOG  prompt_received               session=b8d5726d…  ph=d22050ce7936df5b  status=error:ReadTimeout:  120922ms
+2026-11-21T07:58:02.914567+00:00  APP_LOG     completion_returned           record_id=74560cc0-9ccf-478c-b  session_id=b8d5726d-79d8-47f7-a  durat
+2026-11-21T07:58:02.918076+00:00  PROMPT_LOG  prompt_received               session=b8d5726d…  ph=d22050ce7936df5b  status=error:ReadTimeout:  122921ms
+2026-11-21T07:58:02.918076+00:00  APP_LOG     ollama_error                  session_id=b8d5726d-79d8-47f7-a  error=
+2026-11-21T07:58:02.930582+00:00  APP_LOG     completion_returned           record_id=c29cf8db-f3cf-4272-8  session_id=b8d5726d-79d8-47f7-a  durat
+2026-11-21T07:58:02.936686+00:00  PROMPT_LOG  prompt_received               session=b8d5726d…  ph=d22050ce7936df5b  status=error:ReadTimeout:  122484ms
+2026-11-21T07:58:02.936686+00:00  APP_LOG     ollama_error                  session_id=b8d5726d-79d8-47f7-a  error=
+2026-11-21T07:58:02.957492+00:00  APP_LOG     completion_returned           record_id=aabc255b-67d3-47c0-8  session_id=b8d5726d-79d8-47f7-a  durat
+2026-11-21T07:58:02.960774+00:00  APP_LOG     ollama_error                  session_id=b8d5726d-79d8-47f7-a  error=
+2026-11-21T07:58:02.962245+00:00  PROMPT_LOG  prompt_received               session=b8d5726d…  ph=d22050ce7936df5b  status=error:ReadTimeout:  121172ms
+2026-11-21T07:58:02.978639+00:00  APP_LOG     completion_returned           record_id=69d5d944-60cb-4b1e-b  session_id=b8d5726d-79d8-47f7-a  durat
+2026-11-21T07:58:02.983357+00:00  PROMPT_LOG  prompt_received               session=b8d5726d…  ph=d22050ce7936df5b  status=error:ReadTimeout:  123936ms
+2026-11-21T07:58:02.983357+00:00  APP_LOG     ollama_error                  session_id=b8d5726d-79d8-47f7-a  error=
+2026-11-21T07:58:02.999199+00:00  APP_LOG     completion_returned           record_id=cfc6d877-d574-480a-a  session_id=b8d5726d-79d8-47f7-a  durat
+2026-11-21T07:58:03.005973+00:00  PROMPT_LOG  prompt_received               session=b8d5726d…  ph=d22050ce7936df5b  status=error:ReadTimeout:  121796ms
+2026-11-21T07:58:03.005973+00:00  APP_LOG     ollama_error                  session_id=b8d5726d-79d8-47f7-a  error=
+2026-11-21T07:58:03.020228+00:00  APP_LOG     completion_returned           record_id=0f4ada58-3f85-4315-9  session_id=b8d5726d-79d8-47f7-a  durat
+2026-11-21T07:58:03.022931+00:00  APP_LOG     ollama_error                  session_id=b8d5726d-79d8-47f7-a  error=
+2026-11-21T07:58:03.023961+00:00  PROMPT_LOG  prompt_received               session=b8d5726d…  ph=d22050ce7936df5b  status=error:ReadTimeout:  123782ms
+2026-11-21T07:58:03.030733+00:00  APP_LOG     completion_returned           record_id=e8fec689-290f-43bf-b  session_id=b8d5726d-79d8-47f7-a  durat
+2026-11-21T07:58:03.036610+00:00  PROMPT_LOG  prompt_received               session=b8d5726d…  ph=d22050ce7936df5b  status=error:ReadTimeout:  121452ms
+2026-11-21T07:58:03.036610+00:00  APP_LOG     ollama_error                  session_id=b8d5726d-79d8-47f7-a  error=
+2026-11-21T07:58:03.051481+00:00  APP_LOG     completion_returned           record_id=c7e1eef5-98ea-4c81-9  session_id=b8d5726d-79d8-47f7-a  durat
+2026-11-21T07:58:03.056410+00:00  APP_LOG     ollama_error                  session_id=b8d5726d-79d8-47f7-a  error=
+2026-11-21T07:58:03.058828+00:00  PROMPT_LOG  prompt_received               session=b8d5726d…  ph=d22050ce7936df5b  status=error:ReadTimeout:  123641ms
+2026-11-21T07:58:03.085343+00:00  APP_LOG     completion_returned           record_id=d79d511c-f5b9-45a1-8  session_id=b8d5726d-79d8-47f7-a  durat
+2026-11-21T07:58:03.087953+00:00  APP_LOG     ollama_error                  session_id=b8d5726d-79d8-47f7-a  error=
+2026-11-21T07:58:03.089302+00:00  PROMPT_LOG  prompt_received               session=b8d5726d…  ph=d22050ce7936df5b  status=error:ReadTimeout:  123484ms
+2026-11-21T07:58:03.101048+00:00  APP_LOG     completion_returned           record_id=ad263a66-fb3e-4f6f-9  session_id=b8d5726d-79d8-47f7-a  durat
+2026-11-21T07:58:03.109489+00:00  APP_LOG     ollama_error                  session_id=b8d5726d-79d8-47f7-a  error=
+2026-11-21T07:58:03.110011+00:00  PROMPT_LOG  prompt_received               session=b8d5726d…  ph=d22050ce7936df5b  status=error:ReadTimeout:  122280ms
+2026-11-21T07:58:03.120728+00:00  APP_LOG     completion_returned           record_id=32d68f4a-a4ac-4b17-a  session_id=b8d5726d-79d8-47f7-a  durat
+2026-11-21T07:58:03.128126+00:00  APP_LOG     ollama_error                  session_id=b8d5726d-79d8-47f7-a  error=
+2026-11-21T07:58:03.129250+00:00  PROMPT_LOG  prompt_received               session=b8d5726d…  ph=d22050ce7936df5b  status=error:ReadTimeout:  123327ms
+2026-11-21T07:58:03.143667+00:00  APP_LOG     completion_returned           record_id=bc98aa91-175a-4580-b  session_id=b8d5726d-79d8-47f7-a  durat
+2026-11-21T07:58:03.148292+00:00  PROMPT_LOG  prompt_received               session=b8d5726d…  ph=d22050ce7936df5b  status=error:ReadTimeout:  122875ms
+2026-11-21T07:58:03.148292+00:00  APP_LOG     ollama_error                  session_id=b8d5726d-79d8-47f7-a  error=
+2026-11-21T07:58:03.161104+00:00  APP_LOG     completion_returned           record_id=33052b03-ce32-4708-a  session_id=b8d5726d-79d8-47f7-a  durat
+2026-11-21T07:58:03.166424+00:00  APP_LOG     ollama_error                  session_id=b8d5726d-79d8-47f7-a  error=
+2026-11-21T07:58:03.166968+00:00  PROMPT_LOG  prompt_received               session=b8d5726d…  ph=d22050ce7936df5b  status=error:ReadTimeout:  122514ms
+2026-11-21T07:58:03.180732+00:00  APP_LOG     completion_returned           record_id=d80359fe-76e4-40e6-8  session_id=b8d5726d-79d8-47f7-a  durat
+2026-11-21T07:58:03.203786+00:00  APP_LOG     ollama_error                  session_id=b8d5726d-79d8-47f7-a  error=
+2026-11-21T07:58:03.209417+00:00  PROMPT_LOG  prompt_received               session=b8d5726d…  ph=d22050ce7936df5b  status=error:ReadTimeout:  120655ms
+2026-11-21T07:58:03.231005+00:00  APP_LOG     completion_returned           record_id=6a02fb09-c940-4e5e-8  session_id=b8d5726d-79d8-47f7-a  durat
+2026-11-21T07:58:03.234865+00:00  APP_LOG     ollama_error                  session_id=b8d5726d-79d8-47f7-a  error=
+2026-11-21T07:58:03.235372+00:00  PROMPT_LOG  prompt_received               session=b8d5726d…  ph=d22050ce7936df5b  status=error:ReadTimeout:  120890ms
+2026-11-21T07:58:03.246984+00:00  APP_LOG     completion_returned           record_id=1050539a-03fe-46de-a  session_id=b8d5726d-79d8-47f7-a  durat
+2026-11-21T07:59:12.056163+00:00  APP_LOG     server_stop                   
+====================================================================================================

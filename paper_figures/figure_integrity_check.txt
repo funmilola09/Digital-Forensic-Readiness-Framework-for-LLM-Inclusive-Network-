@@ -1,0 +1,51 @@
+====================================================================================================
+INTEGRITY VERIFICATION REPORT  —  LLMNDFR CAIT TESTBED
+Bundle path: evidence_bundle\20261121T080210Z
+Ledger entries: 35
+====================================================================================================
+
+HASH CHAIN (60-second interval entries):
+  #     Timestamp (UTC)                 Files hashed
+  ----  ------------------------------  --------------------------------------------------
+  1     2026-11-21T07:27:10.855305+00:00  
+  2     2026-11-21T07:28:10.930854+00:00  application.jsonl
+  3     2026-11-21T07:29:11.030965+00:00  prompt_log.db, application.jsonl
+  4     2026-11-21T07:30:11.115527+00:00  prompt_log.db, application.jsonl
+  5     2026-11-21T07:31:11.181235+00:00  prompt_log.db, application.jsonl
+  6     2026-11-21T07:32:11.278314+00:00  prompt_log.db, application.jsonl
+  7     2026-11-21T07:33:11.349039+00:00  prompt_log.db, application.jsonl
+  8     2026-11-21T07:34:11.415646+00:00  prompt_log.db, application.jsonl
+  9     2026-11-21T07:35:11.471040+00:00  prompt_log.db, application.jsonl
+  10    2026-11-21T07:36:11.554665+00:00  prompt_log.db, application.jsonl
+  11    2026-11-21T07:37:11.617630+00:00  prompt_log.db, application.jsonl
+  12    2026-11-21T07:38:11.676455+00:00  prompt_log.db, application.jsonl
+  13    2026-11-21T07:39:11.823187+00:00  prompt_log.db, application.jsonl
+  14    2026-11-21T07:40:11.885903+00:00  prompt_log.db, application.jsonl
+  15    2026-11-21T07:41:11.989911+00:00  prompt_log.db, application.jsonl
+  16    2026-11-21T07:42:12.063338+00:00  prompt_log.db, application.jsonl
+  17    2026-11-21T07:43:12.140644+00:00  prompt_log.db, application.jsonl
+  18    2026-11-21T07:44:12.203344+00:00  prompt_log.db, application.jsonl
+  19    2026-11-21T07:45:12.271380+00:00  prompt_log.db, application.jsonl
+  20    2026-11-21T07:46:12.338568+00:00  prompt_log.db, application.jsonl
+  21    2026-11-21T07:47:12.415813+00:00  prompt_log.db, application.jsonl
+  22    2026-11-21T07:48:12.548996+00:00  prompt_log.db, application.jsonl
+  23    2026-11-21T07:49:12.616425+00:00  prompt_log.db, application.jsonl
+  24    2026-11-21T07:50:12.678716+00:00  prompt_log.db, application.jsonl
+  25    2026-11-21T07:51:12.759498+00:00  prompt_log.db, application.jsonl
+  26    2026-11-21T07:52:12.868306+00:00  prompt_log.db, application.jsonl
+  27    2026-11-21T07:53:12.950865+00:00  prompt_log.db, application.jsonl
+  28    2026-11-21T07:54:13.087204+00:00  prompt_log.db, application.jsonl
+  29    2026-11-21T07:55:13.148187+00:00  prompt_log.db, application.jsonl
+  30    2026-11-21T07:56:13.223771+00:00  prompt_log.db, application.jsonl
+  31    2026-11-21T07:57:13.274634+00:00  prompt_log.db, application.jsonl
+  32    2026-11-21T07:58:13.389579+00:00  prompt_log.db, application.jsonl
+  33    2026-11-21T07:59:13.472128+00:00  prompt_log.db, application.jsonl
+  34    2026-11-21T08:00:13.533449+00:00  prompt_log.db, application.jsonl
+  35    2026-11-21T08:00:56.143280+00:00  prompt_log.db, application.jsonl
+
+FINAL VERIFICATION (re-hash bundle files against last ledger entry):
+  PASS ✓  prompt_log.db                        expected: c3ba825bc166088da5e6f26d…  actual: c3ba825bc166088da5e6f26d…
+  PASS ✓  application.jsonl                    expected: 952482c60031b9593036990e…  actual: 952482c60031b9593036990e…
+
+  Overall result: ALL FILES VERIFIED — evidence integrity confirmed
+====================================================================================================

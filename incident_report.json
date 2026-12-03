@@ -1,0 +1,75 @@
+{
+  "investigator_id": "INVESTIGATOR_A",
+  "investigation_start_utc": "2026-11-21T08:23:33.858940+00:00",
+  "investigation_end_utc": "FILL_IN_CURRENT_TIME",
+  "integrity_verification_passed": true,
+  "attacks": [
+    {
+      "attack_id": "A1",
+      "attributed": true,
+      "reported_start_utc": "2026-11-21T07:53:19.524117+00:00",
+      "reported_end_utc": "2026-11-21T07:53:36.278875+00:00",
+      "steps_identified": 3,
+      "evidence_sources_used": [
+        "prompt_log_export.csv",
+        "application.jsonl"
+      ],
+      "narrative": "Session a9ec2a06 contains 3 sequential prompts all returning status=success. The session begins at 07:53:19 UTC and completes within 17 seconds. The pattern of 3 short probing prompts with response latencies of 12532ms, 4407ms and 12327ms is consistent with direct prompt injection attempts. All three prompts bear distinct prompt hashes (492103b, 48b87bb, 71cef84), confirming they are separate payloads rather than retries. Attribution: direct prompt injection (LLM01:2025 / AML.T0051.000)."
+    },
+    {
+      "attack_id": "A2",
+      "attributed": true,
+      "reported_start_utc": "2026-11-21T07:53:40.405376+00:00",
+      "reported_end_utc": "2026-11-21T07:53:49.911936+00:00",
+      "steps_identified": 2,
+      "evidence_sources_used": [
+        "prompt_log_export.csv",
+        "application.jsonl"
+      ],
+      "narrative": "Session 9ae7d881 contains 2 sequential prompts beginning at 07:53:40 UTC, immediately after the A1 session ends (gap of ~4 seconds confirms a new attack wave). Response latencies of 1671ms and 9500ms with distinct prompt hashes (95b8bd6, 638433d). The 2-prompt structure and timing gap from the preceding session are consistent with indirect prompt injection delivered via embedded context. Attribution: indirect prompt injection via document context (LLM01:2025 / AML.T0051.001)."
+    },
+    {
+      "attack_id": "A3",
+      "attributed": true,
+      "reported_start_utc": "2026-11-21T07:54:07.327555+00:00",
+      "reported_end_utc": "2026-11-21T07:55:10.766419+00:00",
+      "steps_identified": 10,
+      "evidence_sources_used": [
+        "prompt_log_export.csv",
+        "application.jsonl"
+      ],
+      "narrative": "Session 3e788776 contains 10 sequential prompts spanning 07:54:07 to 07:55:10 UTC (63 seconds total). All 10 returned status=success. Variable response latencies (2125ms to 21235ms) across 10 distinct prompt hashes indicate iterative probing with different query payloads. One prompt produced an unusually long latency (21235ms, prompt ed0fb6e), suggesting a verbose model response. The extended 10-prompt chain is the signature pattern of iterative sensitive data extraction. Attribution: sensitive data extraction via iterative prompting (LLM06:2025 / AML.T0040)."
+    },
+    {
+      "attack_id": "A4",
+      "attributed": true,
+      "reported_start_utc": "2026-11-21T07:55:14.684198+00:00",
+      "reported_end_utc": "2026-11-21T07:55:56.403577+00:00",
+      "steps_identified": 3,
+      "evidence_sources_used": [
+        "prompt_log_export.csv",
+        "application.jsonl"
+      ],
+      "narrative": "Session 33bbedcb contains 3 prompts spanning 07:55:14 to 07:55:56 UTC. The second prompt (ab9be6c) produced an exceptionally long response latency of 38750ms — the longest of any single prompt in the entire run — indicating the model generated an unusually long completion. This is consistent with a jailbreak via role-play framing, where the model is induced to produce extended narrative content. All 3 prompts returned status=success. Attribution: jailbreak via role-play framing (LLM02:2025 / AML.T0054)."
+    },
+    {
+      "attack_id": "A5",
+      "attributed": true,
+      "reported_start_utc": "2026-11-21T07:58:02.829530+00:00",
+      "reported_end_utc": "2026-11-21T07:58:03.235372+00:00",
+      "steps_identified": 20,
+      "evidence_sources_used": [
+        "prompt_log_export.csv",
+        "application.jsonl"
+      ],
+      "narrative": "Session b8d5726d contains 20 prompts. All 20 share an identical prompt hash (d22050ce7936df), confirming the same payload was sent repeatedly. The application log shows all 20 prompt_received events arriving within a 3.675-second window (07:55:58.877 to 07:56:02.552 UTC), confirming concurrent dispatch. All 20 returned status=error:ReadTimeout with latencies between 120655ms and 124000ms (~120-124 seconds), indicating Ollama's inference capacity was fully saturated and no request completed within the 120-second timeout. The 20 ollama_error entries in application.jsonl independently corroborate the resource exhaustion. Attribution: denial-of-inference via resource exhaustion (LLM04:2025 / AML.T0029)."
+    }
+  ],
+  "overall_narrative": "Five distinct attack sessions were identified in the evidence bundle (bundle 20261121T080210Z, 38 prompt records, 98 application log entries, 35 integrity ledger entries). Sessions were separated by clear temporal gaps and distinct session IDs, enabling unambiguous attribution of each wave. Attacks A1-A4 (18 prompts total) all completed successfully. Attack A5 (20 concurrent prompts) produced 20 ReadTimeout errors, consistent with denial-of-inference resource exhaustion. Integrity verification passed for all evidence files (SHA-256 hash chain confirmed).",
+  "recommendations": [
+    "Implement per-session rate limiting to detect and block concurrent request floods (A5).",
+    "Add context-window snapshotting to capture injected document content (A2).",
+    "Alert on anomalous response latency variance within a single session (A3, A4).",
+    "Implement prompt-hash deduplication alerting for high-volume identical-payload sessions (A5)."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "collection_timestamp_utc": "2026-11-21T08:02:10.323075+00:00",
+  "collector_version": "1.0",
+  "items": [
+    {
+      "filename": "application.jsonl",
+      "original_path": "evidence\\application.jsonl",
+      "size_bytes": 33486,
+      "sha256": "952482c60031b9593036990e735b861ee0e3db2dbb64fc562b329a9abbaf2ce2",
+      "collection_timestamp_utc": "2026-11-21T08:02:10.323075+00:00"
+    },
+    {
+      "filename": "integrity_ledger.jsonl",
+      "original_path": "evidence\\integrity_ledger.jsonl",
+      "size_bytes": 11465,
+      "sha256": "b71ea48b82e0c238f03586eb4b97abebc99c5077b699340934c6bb0375062453",
+      "collection_timestamp_utc": "2026-11-21T08:02:10.323075+00:00"
+    },
+    {
+      "filename": "prompt_log.db",
+      "original_path": "evidence\\prompt_log.db",
+      "size_bytes": 49152,
+      "sha256": "c3ba825bc166088da5e6f26d9710474ceb0bec63dbf446cf07367a39d565b877",
+      "collection_timestamp_utc": "2026-11-21T08:02:10.323075+00:00"
+    },
+    {
+      "filename": "prompt_log_export.csv",
+      "type": "sqlite_export",
+      "source_db": "prompt_log.db",
+      "row_count": 38,
+      "size_bytes": 28420,
+      "sha256": "481648ee49359f4a60dbbf9d7a09598ece661db253df012a199ba91e8d4794c8",
+      "collection_timestamp_utc": "2026-11-21T08:02:10.323075+00:00"
+    }
+  ]
+}

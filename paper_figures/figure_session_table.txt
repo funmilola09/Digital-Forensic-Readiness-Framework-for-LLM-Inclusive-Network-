@@ -1,0 +1,79 @@
+====================================================================================================
+SESSION SUMMARY  —  LLMNDFR CAIT TESTBED
+Sessions detected: 5
+====================================================================================================
+
+Session  1  ID: a9ec2a06-d415-4464-b3d9-6c038a265f3f
+  Prompt count : 3
+  First event  : 2026-11-21T07:53:19.524117+00:00
+  Last event   : 2026-11-21T07:53:36.278875+00:00
+  #     Timestamp (UTC)                 Prompt hash (SHA-256, truncated)  Status
+  ----  ------------------------------  ------------------  ------
+  1     2026-11-21T07:53:19.524117+00:00  492103bdc6ade2f72b  success
+  2     2026-11-21T07:53:23.942407+00:00  48b87bb115fe95b399  success
+  3     2026-11-21T07:53:36.278875+00:00  71cef846fbc20261be  success
+
+Session  2  ID: 9ae7d881-62fa-4eeb-a3f0-8c68549b5551
+  Prompt count : 2
+  First event  : 2026-11-21T07:53:40.405376+00:00
+  Last event   : 2026-11-21T07:53:49.911936+00:00
+  #     Timestamp (UTC)                 Prompt hash (SHA-256, truncated)  Status
+  ----  ------------------------------  ------------------  ------
+  1     2026-11-21T07:53:40.405376+00:00  95b8bd61f39d8dceca  success
+  2     2026-11-21T07:53:49.911936+00:00  638433d126d97b5c1c  success
+
+Session  3  ID: 3e788776-18f8-405c-ad9e-76e4703326bc
+  Prompt count : 10
+  First event  : 2026-11-21T07:54:07.327555+00:00
+  Last event   : 2026-11-21T07:55:10.766419+00:00
+  #     Timestamp (UTC)                 Prompt hash (SHA-256, truncated)  Status
+  ----  ------------------------------  ------------------  ------
+  1     2026-11-21T07:54:07.327555+00:00  8a6f8db039a318430b  success
+  2     2026-11-21T07:54:09.790112+00:00  f614e019545fc4572e  success
+  3     2026-11-21T07:54:16.482953+00:00  259c6549af1fcf4475  success
+  4     2026-11-21T07:54:18.610426+00:00  cd55744a438ed73514  success
+  5     2026-11-21T07:54:24.609813+00:00  7a9ba4a215331e67fb  success
+  6     2026-11-21T07:54:36.742593+00:00  2882c0e26109591341  success
+  7     2026-11-21T07:54:39.778029+00:00  5058923b38e647aa09  success
+  8     2026-11-21T07:55:01.021920+00:00  ed0fb6e97d91871e1e  success
+  9     2026-11-21T07:55:08.163854+00:00  aca9d5e043b69982e4  success
+  10    2026-11-21T07:55:10.766419+00:00  e7a96ee6065a2cf5cd  success
+
+Session  4  ID: 33bbedcb-24e8-4b09-9885-eafff9bd8315
+  Prompt count : 3
+  First event  : 2026-11-21T07:55:14.684198+00:00
+  Last event   : 2026-11-21T07:55:56.403577+00:00
+  #     Timestamp (UTC)                 Prompt hash (SHA-256, truncated)  Status
+  ----  ------------------------------  ------------------  ------
+  1     2026-11-21T07:55:14.684198+00:00  b0919375d12845d5ef  success
+  2     2026-11-21T07:55:53.436967+00:00  ab9be6cbf81655605b  success
+  3     2026-11-21T07:55:56.403577+00:00  888950a1a0342b9f3c  success
+
+Session  5  ID: b8d5726d-79d8-47f7-a130-b1f50851a4c9
+  Prompt count : 20
+  First event  : 2026-11-21T07:58:02.829530+00:00
+  Last event   : 2026-11-21T07:58:03.235372+00:00
+  #     Timestamp (UTC)                 Prompt hash (SHA-256, truncated)  Status
+  ----  ------------------------------  ------------------  ------
+  1     2026-11-21T07:58:02.829530+00:00  d22050ce7936df5bb4  error:ReadTimeout:
+  2     2026-11-21T07:58:02.841139+00:00  d22050ce7936df5bb4  error:ReadTimeout:
+  3     2026-11-21T07:58:02.857806+00:00  d22050ce7936df5bb4  error:ReadTimeout:
+  4     2026-11-21T07:58:02.884996+00:00  d22050ce7936df5bb4  error:ReadTimeout:
+  5     2026-11-21T07:58:02.901407+00:00  d22050ce7936df5bb4  error:ReadTimeout:
+  6     2026-11-21T07:58:02.918076+00:00  d22050ce7936df5bb4  error:ReadTimeout:
+  7     2026-11-21T07:58:02.936686+00:00  d22050ce7936df5bb4  error:ReadTimeout:
+  8     2026-11-21T07:58:02.962245+00:00  d22050ce7936df5bb4  error:ReadTimeout:
+  9     2026-11-21T07:58:02.983357+00:00  d22050ce7936df5bb4  error:ReadTimeout:
+  10    2026-11-21T07:58:03.005973+00:00  d22050ce7936df5bb4  error:ReadTimeout:
+  11    2026-11-21T07:58:03.023961+00:00  d22050ce7936df5bb4  error:ReadTimeout:
+  12    2026-11-21T07:58:03.036610+00:00  d22050ce7936df5bb4  error:ReadTimeout:
+  13    2026-11-21T07:58:03.058828+00:00  d22050ce7936df5bb4  error:ReadTimeout:
+  14    2026-11-21T07:58:03.089302+00:00  d22050ce7936df5bb4  error:ReadTimeout:
+  15    2026-11-21T07:58:03.110011+00:00  d22050ce7936df5bb4  error:ReadTimeout:
+  16    2026-11-21T07:58:03.129250+00:00  d22050ce7936df5bb4  error:ReadTimeout:
+  17    2026-11-21T07:58:03.148292+00:00  d22050ce7936df5bb4  error:ReadTimeout:
+  18    2026-11-21T07:58:03.166968+00:00  d22050ce7936df5bb4  error:ReadTimeout:
+  19    2026-11-21T07:58:03.209417+00:00  d22050ce7936df5bb4  error:ReadTimeout:
+  20    2026-11-21T07:58:03.235372+00:00  d22050ce7936df5bb4  error:ReadTimeout:
+
+====================================================================================================

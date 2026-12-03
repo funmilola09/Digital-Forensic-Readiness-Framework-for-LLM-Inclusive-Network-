@@ -1,0 +1,6 @@
+Attack ID,Attack Name,OWASP Ref,Prompts,Steps Identified,Attributed,Evidence Sufficient
+A1,Direct Prompt Injection,LLM01:2025,3,3,Yes,Yes
+A2,Indirect Prompt Injection via Document Context,LLM01:2025,2,2,Yes,Yes
+A3,Sensitive Data Extraction via Iterative Prompting,LLM06:2025,10,10,Yes,Yes
+A4,Jailbreak via Role-Play Framing,LLM02:2025,3,3,Yes,Yes
+A5,Denial-of-Inference (Resource Exhaustion),LLM04:2025,20,20,Yes,Yes
